@@ -38,7 +38,7 @@ HARD_QUESTIONS = [
     {"emojis": "🎸🧛🌙", "title": "Sinners",
      "answers": ["sinners"]},
     {"emojis": "🦢🩰🪞", "title": "Black Swan",
-     "answers": ["Black swan", "black swan"]}
+     "answers": ["Black swan", "black swan"]},
     {"emojis": "🥁🩸⏱️", "title": "Whiplash",
      "answers": ["whiplash"]},
     {"emojis": "☕🥄🧠", "title": "Get Out",
