@@ -24,7 +24,7 @@ class ColabScreen: #this is like turtle.Screen() and it holds the picture and as
         pass 
 
   def textinput(self, title, prompt):
-        answer = input(title + ": " + prompt + "\n> ")
+        answer = input(title + ": " + prompt + "  > ")
         if answer.strip().lower() == "skip":
             return None
         return answer
@@ -38,8 +38,9 @@ class ColabScreen: #this is like turtle.Screen() and it holds the picture and as
             self.picture.update(HTML(svg))
 
   def make_picture(self):
-        start = ('<svg xmlns="http://www.w3.org/2000/svg" width="' + str(self.width) +
-                 '" height="' + str(self.height) + '">')
+        start = ('<svg xmlns="http://www.w3.org/2000/svg" width="' + str(self.width * 0.8) +
+                 '" height="' + str(self.height * 0.8) +
+                 '" viewBox="0 0 ' + str(self.width) + ' ' + str(self.height) + '">')
         background = ('<rect width="' + str(self.width) + '" height="' + str(self.height) +
                       '" fill="' + self.background + '"/>')
         return start + background + "".join(self.shapes) + "</svg>"
@@ -109,7 +110,6 @@ class ColabPen:
             self.goto(self.x, self.y - distance)
 
   def write(self, text, align="left", font=("Arial", 8, "normal")):
-        """Write words at the turtle's current spot."""
         name = font[0]
         size = font[1]
         style = font[2]
