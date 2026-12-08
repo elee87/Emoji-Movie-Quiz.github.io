@@ -22,7 +22,7 @@ Copy this Code:
 
 %cd /content
 !rm -rf emoji-movie-quiz
-!git clone -q https://github.com/YOUR-USERNAME/emoji-movie-quiz.git
+!git clone -q https://github.com/elee87/emoji-movie-quiz.git
 %cd /content/emoji-movie-quiz
 from project import play_game
 play_game()
