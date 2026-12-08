@@ -28,7 +28,7 @@ from project import play_game
 play_game()
 
 Click the button below to run the game:
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1I4BGPpbicWTfXsBIvQOUT__aYjnlwuQi?usp=sharing)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]
 
 ## Code Explanation
 
