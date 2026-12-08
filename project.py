@@ -3,8 +3,7 @@ import random
 from QuestionBank import LEVELS, QUESTIONS_PER_LEVEL
 
 from GameFunctions import POINTS_BY_ATTEMPT   # the points for the 1st, 2nd, 3rd try
-from GameFunctions import EMOJI_FONT          # the font used to draw emojis
-from GameFunctions import is_colab  
+from GameFunctions import EMOJI_FONT          # the font used to draw emojis 
 from GameFunctions import setup_screen        # makes the game screen
 from GameFunctions import write_text          # writes words on the screen
 from GameFunctions import draw_screen         # draws the whole question screen
