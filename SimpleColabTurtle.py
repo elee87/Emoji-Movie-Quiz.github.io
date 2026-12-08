@@ -115,11 +115,11 @@ class ColabPen:
         style = font[2]
 
         # Turtle says "left/center/right", pictures say "start/middle/end"
-      if align == "center":
+        if align == "center":
             anchor = "middle"
-      elif align == "right":
+        elif align == "right":
             anchor = "end"
-      else:
+        else:
             anchor = "start"
 
         fonts = "'" + name + "', 'Noto Color Emoji', 'Segoe UI Emoji', 'Apple Color Emoji', sans-serif"
