@@ -108,7 +108,7 @@ class ColabPen:
         else:
             self.goto(self.x, self.y - distance)
 
-    def write(self, text, align="left", font=("Arial", 8, "normal")):
+  def write(self, text, align="left", font=("Arial", 8, "normal")):
         """Write words at the turtle's current spot."""
         name = font[0]
         size = font[1]
@@ -131,10 +131,10 @@ class ColabPen:
                  str(text) + '</text>')
         self.screen.shapes.append(words)
 
-    def clear(self):
+  def clear(self):
         self.screen.shapes.clear()
 
-    def getscreen(self):
+  def getscreen(self):
         return self.screen
 
 
