@@ -4,6 +4,7 @@ from QuestionBank import LEVELS, QUESTIONS_PER_LEVEL
 
 from GameFunctions import POINTS_BY_ATTEMPT   # the points for the 1st, 2nd, 3rd try
 from GameFunctions import EMOJI_FONT          # the font used to draw emojis 
+from GameFUnctions import is_colab
 from GameFunctions import setup_screen        # makes the game screen
 from GameFunctions import write_text          # writes words on the screen
 from GameFunctions import draw_screen         # draws the whole question screen
@@ -105,7 +106,12 @@ def show_final_score(pen, score, total_questions):
     write_text(pen, f"Final Score: {score} / {max_score}", 0, 40, 28, "#a6e3a1")
     write_text(pen, get_final_rank(score, max_score), 0, -30, 24, "#f5c2e7", EMOJI_FONT)
     write_text(pen, "Thanks for playing!", 0, -140, 14, "white")
-
+def is_colab():
+    try:
+        import google.colab
+        return True
+    except ImportError:
+        return False
     pen.getscreen().update()
 
 #----------------------------------------------------------------
