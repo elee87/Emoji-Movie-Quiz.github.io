@@ -106,7 +106,6 @@ def show_final_score(pen, score, total_questions):
     write_text(pen, get_final_rank(score, max_score), 0, -30, 24, "#f5c2e7", EMOJI_FONT)
     write_text(pen, "Thanks for playing!", 0, -140, 14, "white")
 
-
     pen.getscreen().update()
 
 #----------------------------------------------------------------
