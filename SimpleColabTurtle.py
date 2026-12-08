@@ -97,7 +97,7 @@ class ColabPen:
         self.x = x
         self.y = y
 
-    def forward(self, distance):
+  def forward(self, distance):
         direction = self.heading % 360
         if direction == 0:
             self.goto(self.x + distance, self.y)
