@@ -21,9 +21,10 @@ Play in Google Colab
 Copy this Code:
 
 %cd /content
-!rm -rf emoji-movie-quiz
-!git clone -q https://github.com/elee87/emoji-movie-quiz.git
-%cd /content/emoji-movie-quiz
+!rm -rf emoji_game
+!git clone -q https://github.com/elee87/Emoji-Movie-Quiz.github.io emoji_game
+%cd /content/emoji_game
+!ls
 from project import play_game
 play_game()
 
