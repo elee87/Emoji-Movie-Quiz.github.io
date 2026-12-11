@@ -35,8 +35,6 @@ MEDIUM_QUESTIONS = [
      "answers": ["la la land", "lalaland"]},
     {"emojis": "🏹🔥🍞", "title": "The Hunger Games",
      "answers": ["the hunger games", "hunger games"]},
-    {"emojis": "🕷️🏙️🦸", "title": "Spider-Man",
-     "answers": ["spider-man", "spiderman", "spider man"]},
     {"emojis": "🏃🍫🦐", "title": "Forest Gump",
      "answers": ["forest gump", "Forest gump"]},
     {"emojis": "🦖🌴🧬", "title": "Jurassic Park",
