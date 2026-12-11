@@ -50,7 +50,6 @@ def play_question(screen, pen, level_name, number, total, question, score):
     message = ""
 
     # This loop repeats once for each try.
-    # "attempt" counts 0, 1, 2, 3... so attempt 0 is the FIRST try.
     for attempt in range(max_tries):
 
         points_available = POINTS_BY_ATTEMPT[attempt]
@@ -62,8 +61,7 @@ def play_question(screen, pen, level_name, number, total, question, score):
         # Draw the emojis on the screen
         draw_screen(pen, level_name, number, total, score, question["emojis"], message)
 
-        # Ask the player for their guess.
-        # (The f before the quotes lets us put {variables} inside the text.)
+   
         guess = screen.textinput("Question " + str(number),
                                  f"What movie is this?  (worth {points_available} points)")
 
@@ -82,7 +80,7 @@ def play_question(screen, pen, level_name, number, total, question, score):
         if tries_left > 0:
             message = f"❌ Not quite! {tries_left} tries left."
 
-    # If the player ran out of tries (or skipped).Shows the real answer so they can learn it.
+    # If the player ran out of tries (or skipped).Shows the real answer.
     
     draw_screen(pen, level_name, number, total, score, question["emojis"],
                 f"The answer was: {question['title']}")
@@ -104,15 +102,9 @@ def show_final_score(pen, score, total_questions):
     write_text(pen, "Game Over!", 0, 120, 36, "#f9e2af")
     write_text(pen, f"Final Score: {score} / {max_score}", 0, 40, 28, "#a6e3a1")
     write_text(pen, get_final_rank(score, max_score), 0, -30, 24, "#f5c2e7", EMOJI_FONT)
-    
-def is_colab():
-    try:
-        import google.colab
-        return True
-    except ImportError:
-        return False
-    pen.getscreen().update()
+    write_text(pen, "Thanks for playing!", 0, -140, 14, "white")
 
+    pen.getscreen().update()   # this line shows the finished screen
 #----------------------------------------------------------------
 #PLAY WHOLE GAME
 
