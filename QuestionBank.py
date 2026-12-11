@@ -11,6 +11,20 @@ EASY_QUESTIONS = [
      "answers": ["titanic"]},
   {"emojis": "🐠🔍🌊", "title": "Finding Nemo",
      "answers": ["finding nemo", "nemo"]},
+  {"emojis": "⛄❄️👸", "title": "Frozen",
+     "answers": ["frozen"]},
+  {"emojis": "⚡🧙🦉", "title": "Harry Potter",
+     "answers": ["harry potter"]},
+  {"emojis": "🏠😱🎄", "title": "Home Alone",
+     "answers": ["home alone"]},
+  {"emojis": "🚗🏁⚡", "title": "Cars",
+     "answers": ["cars"]},
+  {"emojis": "🧞🪔🐒", "title": "Aladdin",
+     "answers": ["aladdin"]},
+  {"emojis": "🌊🐓🌺", "title": "Moana",
+     "answers": ["moana"]},
+  {"emojis": "🎈🏠👴", "title": "Up",
+     "answers": ["up"]},
 ]
 
 # ---------------- LEVEL 2: MEDIUM ----------------
@@ -27,6 +41,18 @@ MEDIUM_QUESTIONS = [
      "answers": ["forest gump", "Forest gump"]},
     {"emojis": "🦖🌴🧬", "title": "Jurassic Park",
      "answers": ["jurassic park", "Jurassic park"]},
+    {"emojis": "🌪️👠🐕", "title": "The Wizard of Oz",
+     "answers": ["the wizard of oz", "wizard of oz"]},
+    {"emojis": "⏰🚗⚡", "title": "Back to the Future",
+     "answers": ["back to the future"]},
+    {"emojis": "🧹💚💗", "title": "Wicked",
+     "answers": ["wicked"]},
+     {"emojis": "🍌👓💛", "title": "Despicable Me",
+     "answers": ["despicable me", "minions"]},
+    {"emojis": "🐼🥋🍜", "title": "Kung Fu Panda",
+     "answers": ["kung fu panda"]},
+    {"emojis": "🌹🕰️👸", "title": "Beauty and the Beast",
+     "answers": ["beauty and the beast"]},
 ]
 
 # ---------------- LEVEL 3: HARD ----------------
@@ -45,6 +71,14 @@ HARD_QUESTIONS = [
      "answers": ["get out"]},
     {"emojis": "🥯🪨👀", "title": "Everything Everywhere All at Once",
      "answers": ["everything everywhere all at once", "Everything everywhere all at once"]},
+    {"emojis": "🌀💤🏢", "title": "Inception",
+     "answers": ["inception"]},
+    {"emojis": "🍜🪜🏠", "title": "Parasite",
+     "answers": ["parasite"]},
+    {"emojis": "🚿🔪🏨", "title": "Psycho",
+     "answers": ["psycho"]},
+    {"emojis": "🧼👊🏢", "title": "Fight Club",
+     "answers": ["fight club"]},
 ]
 
 # There's only gonna be 7 questions asked in total, 2 Easy + 3 Medium + 2 Hard
